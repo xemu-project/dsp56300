@@ -51,7 +51,7 @@ jobs:
         with:
           cache-all-crates: true
 
-      - uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # v2
+      - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2
         if: matrix.os == 'ubuntu-latest'
         with:
           tool: cargo-llvm-cov
@@ -124,7 +124,7 @@ jobs:
           cache-all-crates: true
           cache-key: ${{ matrix.target }}
 
-      - uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # v2
+      - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2
         with:
           tool: cargo-about
 
